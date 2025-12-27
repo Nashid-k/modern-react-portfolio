@@ -21,11 +21,39 @@ export const personalInfo = {
 export const summary = "Software Developer with hands-on experience building and deploying full-stack web applications using the MERN stack and TypeScript. Skilled in developing responsive user interfaces, secure REST APIs, authentication systems, and production-ready features. Strong problem-solving ability with experience delivering end-to-end functionality in real-world development environments. Currently seeking a new opportunity to switch roles in the software engineering field.";
 
 export const skills = {
-  Frontend: ["React.js", "JavaScript", "TypeScript", "Redux Toolkit", "Tailwind CSS", "Bootstrap"],
-  Backend: ["Node.js", "Express.js", "REST APIs", "JWT Authentication"],
-  Databases: ["MongoDB", "PostgreSQL"],
-  Tools: ["Git", "GitHub", "Postman", "AWS EC2", "Vercel", "Render", "Linux"],
-  Core: ["Full-Stack Development", "API Design", "Debugging", "Performance Optimization"]
+  Frontend: [
+    { name: "React.js", level: 90 },
+    { name: "JavaScript", level: 95 },
+    { name: "TypeScript", level: 85 },
+    { name: "Redux Toolkit", level: 80 },
+    { name: "Tailwind CSS", level: 90 },
+    { name: "Bootstrap", level: 85 }
+  ],
+  Backend: [
+    { name: "Node.js", level: 90 },
+    { name: "Express.js", level: 90 },
+    { name: "REST APIs", level: 95 },
+    { name: "JWT Authentication", level: 85 }
+  ],
+  Databases: [
+    { name: "MongoDB", level: 90 },
+    { name: "PostgreSQL", level: 75 }
+  ],
+  Tools: [
+    { name: "Git", level: 90 },
+    { name: "GitHub", level: 90 },
+    { name: "Postman", level: 95 },
+    { name: "AWS EC2", level: 70 },
+    { name: "Vercel", level: 85 },
+    { name: "Render", level: 80 },
+    { name: "Linux", level: 75 }
+  ],
+  Core: [
+    { name: "Full-Stack Development", level: 90 },
+    { name: "API Design", level: 90 },
+    { name: "Debugging", level: 95 },
+    { name: "Performance Optimization", level: 85 }
+  ]
 };
 
 export const experience = [
@@ -57,6 +85,7 @@ export const projects = [
   {
     title: "Commerce Management Platform",
     tech: "MERN Stack",
+    preview: "/project-commerce.png",
     description: [
       "Designed and developed a full-stack commerce platform supporting user authentication, product catalog, cart, and order workflows.",
       "Implemented admin dashboard with role-based access control for inventory and order management.",
@@ -67,6 +96,7 @@ export const projects = [
   {
     title: "Content Publishing Platform",
     tech: "MERN Stack",
+    preview: "/project-content.png",
     description: [
       "Developed a multi-user content management system with JWT-based authentication and role-based permissions.",
       "Implemented CRUD operations for articles, comments, and user profiles.",
@@ -76,6 +106,7 @@ export const projects = [
   {
     title: "Marketplace Listing System",
     tech: "React, Node.js",
+    preview: "/project-marketplace.png",
     description: [
         "Built a product listing application with authentication, image uploads, and CRUD functionality.",
         "Implemented form validation, protected routes, and responsive UI components."
@@ -84,6 +115,7 @@ export const projects = [
   {
     title: "Media Browsing Interface",
     tech: "React",
+    preview: "/project-media.png",
     description: [
         "Developed a responsive media browsing interface with dynamic routing and reusable UI components.",
         "Focused on layout consistency, performance, and mobile responsiveness."

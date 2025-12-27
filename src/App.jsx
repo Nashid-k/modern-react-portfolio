@@ -4,6 +4,8 @@ import Hero from './components/Hero';
 import About from './components/About';
 import Skills from './components/Skills';
 import ToastProvider from './components/ui/ToastProvider';
+import LoadingScreen from './components/ui/LoadingScreen';
+import ParticleBackground from './components/ui/ParticleBackground';
 import { useEffect, Suspense, lazy, useMemo } from 'react';
 
 // Lazy load heavy components for better initial load performance
@@ -45,46 +47,53 @@ function App() {
   ), []);
 
   return (
-    <div className="min-h-screen bg-[#F5F5F7] dark:bg-black text-neutral-900 dark:text-white relative overflow-hidden transition-colors duration-500">
-      {/* Subtle Background Glow */}
-      {backgroundGlow}
+    <>
+      <LoadingScreen />
 
-      <Navbar />
+      <div className="min-h-screen bg-[#F5F5F7] dark:bg-black text-neutral-900 dark:text-white relative overflow-hidden transition-colors duration-500">
+        {/* Particle Background */}
+        <ParticleBackground />
 
-      <main className="relative z-10">
-        <Hero />
-        <div className="container mx-auto px-6 md:px-12 lg:px-20 space-y-32 pb-32">
-          <About />
-          <Skills />
+        {/* Subtle Background Glow */}
+        {backgroundGlow}
 
-          <Suspense fallback={loadingFallback}>
-            <Experience />
-          </Suspense>
+        <Navbar />
 
-          <Suspense fallback={loadingFallback}>
-            <Projects />
-          </Suspense>
+        <main className="relative z-10">
+          <Hero />
+          <div className="container mx-auto px-6 md:px-12 lg:px-20 space-y-32 pb-32">
+            <About />
+            <Skills />
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20">
             <Suspense fallback={loadingFallback}>
-              <Education />
+              <Experience />
             </Suspense>
+
             <Suspense fallback={loadingFallback}>
-              <Strengths />
+              <Projects />
+            </Suspense>
+
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20">
+              <Suspense fallback={loadingFallback}>
+                <Education />
+              </Suspense>
+              <Suspense fallback={loadingFallback}>
+                <Strengths />
+              </Suspense>
+            </div>
+
+            <Suspense fallback={loadingFallback}>
+              <Contact />
             </Suspense>
           </div>
+        </main>
 
-          <Suspense fallback={loadingFallback}>
-            <Contact />
-          </Suspense>
-        </div>
-      </main>
-
-      <Suspense fallback={chatLoadingFallback}>
-        <ChatWidget />
-      </Suspense>
-      <ToastProvider />
-    </div>
+        <Suspense fallback={chatLoadingFallback}>
+          <ChatWidget />
+        </Suspense>
+        <ToastProvider />
+      </div>
+    </>
   );
 }
 

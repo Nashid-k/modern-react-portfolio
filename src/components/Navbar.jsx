@@ -43,56 +43,110 @@ const Navbar = memo(() => {
   }, []);
 
   useEffect(() => {
-    // Use Intersection Observer instead of scroll listener for better performance
-    // Query ALL sections on the page, not just navbar-linked ones
-    const allSections = Array.from(document.querySelectorAll('section[id]'));
-
     // Create a Set of navbar section IDs for quick lookup
     const navbarSectionIds = new Set(links.map(link => link.href.substring(1)));
 
-    // Track which sections are currently visible - MUST be outside callback to persist
-    const visibilityMap = new Map();
+    // Track intersection ratios
+    const intersectionData = new Map();
 
     const observer = new IntersectionObserver(
       (entries) => {
         // Do not update active section if we are manually scrolling to a target
         if (isScrollingRef.current) return;
 
-        // Update visibility map with latest intersection data
+        // Update intersection data with latest information
         entries.forEach(entry => {
-          visibilityMap.set(entry.target.id, entry.isIntersecting);
+          intersectionData.set(entry.target.id, {
+            isIntersecting: entry.isIntersecting,
+            intersectionRatio: entry.intersectionRatio,
+            boundingClientRect: entry.boundingClientRect
+          });
         });
 
-        // Find the first visible navbar section in document order (top to bottom)
-        // This ensures we highlight the topmost visible navbar section
-        let foundActiveSection = null;
+        // Find the navbar section with the highest intersection ratio
+        let bestSection = null;
+        let highestRatio = 0;
 
-        for (const section of allSections) {
-          const isVisible = visibilityMap.get(section.id);
-          const isNavbarSection = navbarSectionIds.has(section.id);
+        // Get all currently observed sections
+        entries.forEach(entry => {
+          const data = intersectionData.get(entry.target.id);
+          const isNavbarSection = navbarSectionIds.has(entry.target.id);
 
-          // If this section is visible AND it's a navbar section, we found our candidate
-          if (isVisible && isNavbarSection) {
-            foundActiveSection = section.id;
-            break; // Take the first visible navbar section from the top
+          if (data && data.isIntersecting && isNavbarSection) {
+            if (data.intersectionRatio > highestRatio) {
+              highestRatio = data.intersectionRatio;
+              bestSection = entry.target.id;
+            }
           }
-        }
+        });
 
-        // Only update if we found a visible navbar section
-        if (foundActiveSection) {
-          setActiveSection(foundActiveSection);
+        // Update active section if we found a visible navbar section
+        if (bestSection) {
+          setActiveSection(bestSection);
         }
       },
       {
-        threshold: 0.3,
-        rootMargin: '-100px 0px -66% 0px'
+        threshold: [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0],
+        rootMargin: '-80px 0px -50% 0px'
       }
     );
 
-    allSections.forEach(section => observer.observe(section));
+    // Function to observe all existing sections
+    const observeAllSections = () => {
+      const allSections = document.querySelectorAll('section[id]');
+      allSections.forEach(section => {
+        observer.observe(section);
+      });
+    };
 
-    return () => observer.disconnect();
-  }, [links]);
+    // Initial observation
+    observeAllSections();
+
+    // Watch for new sections being added (for lazy-loaded components)
+    const mutationObserver = new MutationObserver(() => {
+      observeAllSections();
+    });
+
+    mutationObserver.observe(document.body, {
+      childList: true,
+      subtree: true
+    });
+
+    // Add keyboard navigation
+    const handleKeyPress = (e) => {
+      // Escape key to close mobile menu
+      if (e.key === 'Escape' && isOpen) {
+        setIsOpen(false);
+      }
+
+      // Number keys 1-5 for quick navigation
+      if (!e.ctrlKey && !e.altKey && !e.metaKey) {
+        const keyMap = {
+          '1': 'home',
+          '2': 'about',
+          '3': 'experience',
+          '4': 'projects',
+          '5': 'contact'
+        };
+
+        const targetSection = keyMap[e.key];
+        if (targetSection && !document.activeElement.matches('input, textarea')) {
+          e.preventDefault();
+          handleLinkClick(targetSection);
+          document.getElementById(targetSection)?.scrollIntoView({ behavior: 'smooth' });
+        }
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyPress);
+
+    return () => {
+      observer.disconnect();
+      mutationObserver.disconnect();
+      window.removeEventListener('keydown', handleKeyPress);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [links, isOpen]); // handleLinkClick is stable (useCallback with []), safe to omit
 
   return (
     <div
