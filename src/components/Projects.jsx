@@ -91,7 +91,9 @@ const Projects = memo(() => {
                                             {project.title}
                                         </h3>
                                         <motion.a
-                                            href="#"
+                                            href={project.live || "#"}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
                                             className="p-2 rounded-full bg-black/5 dark:bg-white/5 hover:bg-black/10 dark:hover:bg-white/10 text-neutral-900 dark:text-white transition-all duration-300"
                                             whileHover={{ scale: 1.1, rotate: 45 }}
                                             whileTap={{ scale: 0.95 }}
@@ -133,14 +135,17 @@ const Projects = memo(() => {
                                     </ul>
 
                                     <div className="pt-4 flex items-center gap-4 text-sm font-medium">
-                                        <motion.button
+                                        <motion.a
+                                            href={project.github || "#"}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
                                             className="flex items-center gap-2 text-neutral-900 dark:text-white hover:text-neutral-600 dark:hover:text-neutral-300 transition-colors"
                                             whileHover={{ x: 2 }}
                                             whileTap={{ scale: 0.95 }}
                                         >
                                             <Github size={16} />
                                             <span>Source</span>
-                                        </motion.button>
+                                        </motion.a>
                                     </div>
                                 </div>
                             </SpotlightCard>

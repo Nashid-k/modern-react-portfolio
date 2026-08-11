@@ -1,5 +1,4 @@
-
-import { Github, Linkedin, Mail, Globe } from 'lucide-react';
+import { Github, Linkedin, Mail } from 'lucide-react';
 
 export const personalInfo = {
   name: "NASHID K",
@@ -84,8 +83,10 @@ export const experience = [
 export const projects = [
   {
     title: "Commerce Management Platform",
-    tech: "MERN Stack",
+    tech: "MERN Stack, EJS, Razorpay",
     preview: "/project-commerce.png",
+    github: "https://github.com/Nashid-k/mvc-ecommerce-platform",
+    live: "https://github.com/Nashid-k/mvc-ecommerce-platform",
     description: [
       "Designed and developed a full-stack commerce platform supporting user authentication, product catalog, cart, and order workflows.",
       "Implemented admin dashboard with role-based access control for inventory and order management.",
@@ -95,8 +96,10 @@ export const projects = [
   },
   {
     title: "Content Publishing Platform",
-    tech: "MERN Stack",
+    tech: "MERN Stack, JWT Auth",
     preview: "/project-content.png",
+    github: "https://github.com/Nashid-k/bloghub-frontend",
+    live: "https://github.com/Nashid-k/bloghub-frontend",
     description: [
       "Developed a multi-user content management system with JWT-based authentication and role-based permissions.",
       "Implemented CRUD operations for articles, comments, and user profiles.",
@@ -105,8 +108,10 @@ export const projects = [
   },
   {
     title: "Marketplace Listing System",
-    tech: "React, Node.js",
+    tech: "React, Node.js, WebSockets",
     preview: "/project-marketplace.png",
+    github: "https://github.com/Nashid-k/grind-client",
+    live: "https://github.com/Nashid-k/grind-client",
     description: [
         "Built a product listing application with authentication, image uploads, and CRUD functionality.",
         "Implemented form validation, protected routes, and responsive UI components."
@@ -114,8 +119,10 @@ export const projects = [
   },
   {
     title: "Media Browsing Interface",
-    tech: "React",
+    tech: "React, Cypress Testing",
     preview: "/project-media.png",
+    github: "https://github.com/Nashid-k/streamly-frontend",
+    live: "https://github.com/Nashid-k/streamly-frontend",
     description: [
         "Developed a responsive media browsing interface with dynamic routing and reusable UI components.",
         "Focused on layout consistency, performance, and mobile responsiveness."
