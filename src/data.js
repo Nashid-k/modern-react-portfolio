@@ -86,7 +86,7 @@ export const projects = [
   {
     title: "Axiom Learning Operating System",
     tech: "Next.js, TypeScript, Gemini AI, Redis, MongoDB, Jest",
-    preview: "/project-axiom.png",
+    preview: "/project-axiom.jpg",
     github: "https://github.com/Nashid-k/axiom-e-learning",
     live: "https://github.com/Nashid-k/axiom-e-learning",
     description: [
@@ -99,7 +99,7 @@ export const projects = [
   {
     title: "PrepHub Collaborative Coding Workspace",
     tech: "React, Node.js, WebSockets, Yjs CRDTs, Docker, Gemini AI",
-    preview: "/project-prephub.png",
+    preview: "/project-prephub.jpg",
     github: "https://github.com/Nashid-k/prephub-dev-frontend",
     live: "https://github.com/Nashid-k/prephub-dev-frontend",
     description: [
@@ -111,7 +111,7 @@ export const projects = [
   {
     title: "Aura Clean Architecture Core",
     tech: "Node.js, Express, React, DDD, Feature-Sliced Design",
-    preview: "/project-aura.png",
+    preview: "/project-aura.jpg",
     github: "https://github.com/Nashid-k/aura-backend",
     live: "https://github.com/Nashid-k/aura-backend",
     description: [
@@ -123,7 +123,7 @@ export const projects = [
   {
     title: "Streamly Cinematic Catalog",
     tech: "Next.js, TypeScript, Tailwind, Cypress, TMDB API",
-    preview: "/project-streamly.png",
+    preview: "/project-streamly.jpg",
     github: "https://github.com/Nashid-k/streamly-frontend",
     live: "https://github.com/Nashid-k/streamly-frontend",
     description: [
@@ -135,7 +135,7 @@ export const projects = [
   {
     title: "MVC Commerce Platform",
     tech: "Node.js, Express, MongoDB, EJS, Razorpay, Google OAuth",
-    preview: "/project-commerce.png",
+    preview: "/project-commerce.jpg",
     github: "https://github.com/Nashid-k/mvc-ecommerce-platform",
     live: "https://github.com/Nashid-k/mvc-ecommerce-platform",
     description: [
@@ -147,7 +147,7 @@ export const projects = [
   {
     title: "BlogHub Content Publishing",
     tech: "TypeScript, Node.js, Express, React, JWT Auth",
-    preview: "/project-bloghub.png",
+    preview: "/project-bloghub.jpg",
     github: "https://github.com/Nashid-k/bloghub-frontend",
     live: "https://github.com/Nashid-k/bloghub-frontend",
     description: [
