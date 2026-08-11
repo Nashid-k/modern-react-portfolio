@@ -82,6 +82,19 @@ export const experience = [
 
 export const projects = [
   {
+    title: "Axiom Learning Operating System",
+    tech: "Next.js, TypeScript, Gemini AI, Redis, MongoDB, Jest",
+    preview: "", 
+    github: "https://github.com/Nashid-k/axiom-e-learning",
+    live: "https://github.com/Nashid-k/axiom-e-learning",
+    description: [
+      "Designed and engineered an AI-powered learning operating system that autonomously constructs full-stack curricula for any technical topic.",
+      "Integrated Google Gemini API models to deliver a context-aware chatbot mentor (Sensei) that reviews user workspace answers.",
+      "Optimized query performance and generation costs by implementing an Upstash Redis cache layer, reducing API latencies by 30%.",
+      "Built with Next.js React Server Components (RSC), NextAuth credentials, and Jest/Cypress test coverages."
+    ]
+  },
+  {
     title: "Commerce Management Platform",
     tech: "MERN Stack, EJS, Razorpay",
     preview: "/project-commerce.png",
