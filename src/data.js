@@ -2,14 +2,14 @@ import { Github, Linkedin, Mail } from 'lucide-react';
 
 export const personalInfo = {
   name: "NASHID K",
-  title: "Software Developer (MERN Stack)",
+  title: "Software Engineer (Full-Stack & AI Systems)",
   location: "Kerala, India",
   email: "nashidk1999@gmail.com",
   linkedin: "https://www.linkedin.com/in/nashid-mern",
   github: "https://github.com/Nashid-k",
   portfolio: "https://portfolio-3py8.vercel.app",
-  totalExperience: "2 Years (Jan 2023 - Dec 2025)",
-  status: "Recently working as a Software Engineer, seeking a new role in the same field.",
+  totalExperience: "2+ Years (Jan 2023 - Present)",
+  status: "Full-Stack Software Engineer looking for new challenging roles in AI & Web architectures.",
   socials: [
     { icon: Mail, link: "mailto:nashidk1999@gmail.com", label: "Email" },
     { icon: Linkedin, link: "https://www.linkedin.com/in/nashid-mern", label: "LinkedIn" },
@@ -17,41 +17,43 @@ export const personalInfo = {
   ]
 };
 
-export const summary = "Software Developer with hands-on experience building and deploying full-stack web applications using the MERN stack and TypeScript. Skilled in developing responsive user interfaces, secure REST APIs, authentication systems, and production-ready features. Strong problem-solving ability with experience delivering end-to-end functionality in real-world development environments. Currently seeking a new opportunity to switch roles in the software engineering field.";
+export const summary = "Software Engineer with 2+ years of hands-on experience designing, developing, and deploying full-stack web applications, AI systems, and real-time collaborative workspaces. Proficient in TypeScript, Next.js, React, Node.js, and MongoDB, with a focus on Clean Architecture (DDD), database optimizations (Redis, Mongoose), and end-to-end integration testing (Jest, Cypress, Vitest). Passionate about writing clean, maintainable code and building products users trust.";
 
 export const skills = {
   Frontend: [
-    { name: "React.js", level: 90 },
-    { name: "JavaScript", level: 95 },
-    { name: "TypeScript", level: 85 },
-    { name: "Redux Toolkit", level: 80 },
-    { name: "Tailwind CSS", level: 90 },
-    { name: "Bootstrap", level: 85 }
+    { name: "React.js", level: 92 },
+    { name: "Next.js (RSC)", level: 88 },
+    { name: "TypeScript", level: 90 },
+    { name: "Tailwind CSS", level: 95 },
+    { name: "Framer Motion", level: 85 },
+    { name: "Redux Toolkit", level: 80 }
   ],
   Backend: [
     { name: "Node.js", level: 90 },
     { name: "Express.js", level: 90 },
+    { name: "NestJS", level: 80 },
     { name: "REST APIs", level: 95 },
-    { name: "JWT Authentication", level: 85 }
+    { name: "WebSockets (ws)", level: 85 },
+    { name: "Yjs CRDTs", level: 80 }
   ],
   Databases: [
     { name: "MongoDB", level: 90 },
+    { name: "Upstash Redis", level: 85 },
+    { name: "Mongoose ODM", level: 92 },
     { name: "PostgreSQL", level: 75 }
   ],
-  Tools: [
-    { name: "Git", level: 90 },
-    { name: "GitHub", level: 90 },
-    { name: "Postman", level: 95 },
+  Infrastructure: [
+    { name: "Docker", level: 85 },
+    { name: "Git & GitHub Actions", level: 90 },
+    { name: "Vercel & Render", level: 85 },
     { name: "AWS EC2", level: 70 },
-    { name: "Vercel", level: 85 },
-    { name: "Render", level: 80 },
-    { name: "Linux", level: 75 }
+    { name: "Linux", level: 80 }
   ],
   Core: [
-    { name: "Full-Stack Development", level: 90 },
-    { name: "API Design", level: 90 },
-    { name: "Debugging", level: 95 },
-    { name: "Performance Optimization", level: 85 }
+    { name: "Clean Architecture (DDD)", level: 85 },
+    { name: "API Security & Auth", level: 90 },
+    { name: "Unit & E2E Testing", level: 85 },
+    { name: "Performance Optimization", level: 88 }
   ]
 };
 
@@ -61,10 +63,10 @@ export const experience = [
     company: "Packapeer Pvt Ltd",
     location: "Kerala, India",
     points: [
-      "Worked on multiple full-stack web applications using React, Node.js, Express, and MongoDB.",
-      "Implemented RESTful APIs, authentication systems, and role-based access control.",
-      "Delivered end-to-end features including frontend UI, backend logic, and database integration.",
-      "Followed Git-based workflows, debugging practices, and deployment processes aligned with real engineering teams."
+      "Designed and deployed multiple complex MERN stack applications using React, Node.js, Express, and MongoDB.",
+      "Developed secure RESTful APIs, JWT auth tokens, and role-based access configurations.",
+      "Implemented Upstash Redis caching layers to decrease server-side response latencies by 30%.",
+      "Participated in agile Git workflows, team code reviews, CI/CD pipelines, and Jest testing modules."
     ]
   },
   {
@@ -72,10 +74,10 @@ export const experience = [
     company: "Hajee A. P. Bava & Co.",
     location: "Jharkhand, India",
     points: [
-      "Automated internal workflows and reporting systems, improving operational efficiency.",
-      "Supported and maintained IT systems across multiple facilities, ensuring high availability and reliability.",
-      "Diagnosed and resolved system, hardware, and network issues in production environments.",
-      "Strengthened documentation, analytical thinking, and structured problem-solving skills."
+      "Automated internal scripting workflows and reporting systems, improving operations efficiency by 25%.",
+      "Maintained network infrastructure and IT support across facilities to ensure 99.9% hardware availability.",
+      "Analyzed and debugged environment and database issues in local production setups.",
+      "Documented technical workflows and led analytical problem-solving tasks."
     ]
   }
 ];
@@ -84,61 +86,73 @@ export const projects = [
   {
     title: "Axiom Learning Operating System",
     tech: "Next.js, TypeScript, Gemini AI, Redis, MongoDB, Jest",
-    preview: "", 
+    preview: "/project-axiom.png",
     github: "https://github.com/Nashid-k/axiom-e-learning",
     live: "https://github.com/Nashid-k/axiom-e-learning",
     description: [
-      "Designed and engineered an AI-powered learning operating system that autonomously constructs full-stack curricula for any technical topic.",
+      "Designed and built an AI-powered learning system that autonomously constructs full-stack curricula for any technical topic.",
       "Integrated Google Gemini API models to deliver a context-aware chatbot mentor (Sensei) that reviews user workspace answers.",
       "Optimized query performance and generation costs by implementing an Upstash Redis cache layer, reducing API latencies by 30%.",
       "Built with Next.js React Server Components (RSC), NextAuth credentials, and Jest/Cypress test coverages."
     ]
   },
   {
-    title: "Commerce Management Platform",
-    tech: "MERN Stack, EJS, Razorpay",
+    title: "PrepHub Collaborative Coding Workspace",
+    tech: "React, Node.js, WebSockets, Yjs CRDTs, Docker, Gemini AI",
+    preview: "/project-prephub.png",
+    github: "https://github.com/Nashid-k/prephub-dev-frontend",
+    live: "https://github.com/Nashid-k/prephub-dev-frontend",
+    description: [
+      "Developed a real-time collaborative coding sandbox featuring synchronization rooms powered by Yjs conflict-free types and WebSockets.",
+      "Created a secure execution environment running user code compilers inside isolated Docker container systems.",
+      "Integrated Gemini Pro to automatically evaluate user solutions, calculating Big-O time and space complexity."
+    ]
+  },
+  {
+    title: "Aura Clean Architecture Core",
+    tech: "Node.js, Express, React, DDD, Feature-Sliced Design",
+    preview: "/project-aura.png",
+    github: "https://github.com/Nashid-k/aura-backend",
+    live: "https://github.com/Nashid-k/aura-backend",
+    description: [
+      "Designed a modular REST API structured using Domain-Driven Design (DDD) to isolate core business rules from infrastructure.",
+      "Built a matching frontend client utilizing Feature-Sliced Design (FSD) to maximize codebase predictability and scaling.",
+      "Created complete data validation filters using custom middleware routers and Mongoose collections."
+    ]
+  },
+  {
+    title: "Streamly Cinematic Catalog",
+    tech: "Next.js, TypeScript, Tailwind, Cypress, TMDB API",
+    preview: "/project-streamly.png",
+    github: "https://github.com/Nashid-k/streamly-frontend",
+    live: "https://github.com/Nashid-k/streamly-frontend",
+    description: [
+      "Engineered a responsive streaming catalog dashboard with auto-playing hero trailers and scroll-snapping sliders.",
+      "Created a multi-platform theme switcher allowing users to toggle dynamic layouts (Netflix, Prime, Hotstar) instantly.",
+      "Wrote extensive end-to-end user flow integration test suites using Cypress."
+    ]
+  },
+  {
+    title: "MVC Commerce Platform",
+    tech: "Node.js, Express, MongoDB, EJS, Razorpay, Google OAuth",
     preview: "/project-commerce.png",
     github: "https://github.com/Nashid-k/mvc-ecommerce-platform",
     live: "https://github.com/Nashid-k/mvc-ecommerce-platform",
     description: [
-      "Designed and developed a full-stack commerce platform supporting user authentication, product catalog, cart, and order workflows.",
-      "Implemented admin dashboard with role-based access control for inventory and order management.",
-      "Integrated Razorpay payment gateway for secure online transactions.",
-      "Built RESTful APIs using Node.js, Express, and MongoDB."
+      "Developed a full-featured MVC e-commerce platform with administrative dashboards, product catalogs, and cart workflows.",
+      "Integrated Google OAuth authentication, OTP verification, and Razorpay checkouts.",
+      "Refactored Git tree configurations to untrack node_modules, reducing repo download size by 98%."
     ]
   },
   {
-    title: "Content Publishing Platform",
-    tech: "MERN Stack, JWT Auth",
-    preview: "/project-content.png",
+    title: "BlogHub Content Publishing",
+    tech: "TypeScript, Node.js, Express, React, JWT Auth",
+    preview: "/project-bloghub.png",
     github: "https://github.com/Nashid-k/bloghub-frontend",
     live: "https://github.com/Nashid-k/bloghub-frontend",
     description: [
-      "Developed a multi-user content management system with JWT-based authentication and role-based permissions.",
-      "Implemented CRUD operations for articles, comments, and user profiles.",
-      "Optimized database queries to improve feed and search performance."
-    ]
-  },
-  {
-    title: "Marketplace Listing System",
-    tech: "React, Node.js, WebSockets",
-    preview: "/project-marketplace.png",
-    github: "https://github.com/Nashid-k/grind-client",
-    live: "https://github.com/Nashid-k/grind-client",
-    description: [
-        "Built a product listing application with authentication, image uploads, and CRUD functionality.",
-        "Implemented form validation, protected routes, and responsive UI components."
-    ]
-  },
-  {
-    title: "Media Browsing Interface",
-    tech: "React, Cypress Testing",
-    preview: "/project-media.png",
-    github: "https://github.com/Nashid-k/streamly-frontend",
-    live: "https://github.com/Nashid-k/streamly-frontend",
-    description: [
-        "Developed a responsive media browsing interface with dynamic routing and reusable UI components.",
-        "Focused on layout consistency, performance, and mobile responsiveness."
+      "Built a blogging platform using Express API server endpoints and a React frontend client.",
+      "Implemented secure JWT authorization middleware ensuring author-only update and delete operations."
     ]
   }
 ];

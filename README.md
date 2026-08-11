@@ -1,106 +1,71 @@
-# Nashid K - Portfolio
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!--                     NASHID K  —  PORTFOLIO WEBSITE                 -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
 
-> **Full Stack MERN Developer** | React • Node.js • TypeScript • MongoDB
+# 🌐 Modern React Portfolio — Developer Showcase
 
-A modern, responsive portfolio website showcasing my projects, skills, and experience as a Full Stack Developer.
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19.x-61DAFB?style=flat-square&logo=react" alt="React" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Vite-7.x-646CFF?style=flat-square&logo=vite" alt="Vite" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/TailwindCSS-3.x-38B2AC?style=flat-square&logo=tailwindcss" alt="Tailwind" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Animation-Framer%20Motion-pink?style=flat-square" alt="Framer Motion" />
+</p>
 
-## 🚀 Live Demo
-
-[View Portfolio](https://portfolio-3py8.vercel.app/)
-
-## ✨ Features
-
-- **Modern Design**: Clean, minimalist UI with glassmorphism effects and smooth animations
-- **Dark Mode**: Automatic theme switching with light/dark mode support
-- **AI Chat Assistant**: Interactive chatbot powered by OpenAI to answer questions about my experience and skills
-- **Responsive**: Fully responsive design that works on all devices
-- **Performance Optimized**: Lazy loading, code splitting, and optimized bundle size
-- **Smooth Animations**: Framer Motion animations for enhanced user experience
-- **Project Showcases**: Animated preview images for featured projects
-
-## 🛠️ Tech Stack
-
-### Frontend
-- React 19
-- Framer Motion (animations)
-- Tailwind CSS (styling)
-- Lucide React (icons)
-- React Markdown
-
-### Build Tools
-- Vite (dev server & bundler)
-- ESLint (linting)
-
-### Deployment
-- Vercel
-
-## 📦 Installation
-
-```bash
-# Clone the repository
-git clone https://github.com/Nashid-k/pf.git
-
-# Navigate to project directory
-cd portfolio
-
-# Install dependencies
-npm install
-
-# Create .env file and add your OpenAI API key (optional, for chat feature)
-echo "VITE_OPENAI_API_KEY=your_api_key_here" > .env
-
-# Start development server
-npm run dev
-```
-
-## 🔧 Available Scripts
-
-```bash
-npm run dev      # Start development server
-npm run build    # Build for production
-npm run preview  # Preview production build
-npm run lint     # Run ESLint
-```
-
-## 🎨 Key Components
-
-- **Navbar**: Sticky navigation with active section highlighting using Intersection Observer
-- **Hero**: Landing section with call-to-action
-- **About**: Introduction and summary
-- **Skills**: Technical skills categorized by domain
-- **Experience**: Professional work history
-- **Projects**: Portfolio of 4+ projects with animated previews
-- **Education & Strengths**: Educational background and core competencies
-- **Contact**: Contact form with social links
-- **ChatWidget**: AI-powered chat assistant
-
-## 🔐 Environment Variables
-
-Create a `.env` file in the root directory:
-
-```env
-VITE_OPENAI_API_KEY=your_openai_api_key_here
-```
-
-> **Note**: The ChatWidget feature requires an OpenAI API key. The rest of the portfolio works without it.
-
-## 📱 Browser Support
-
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-
-## 📄 License
-
-This project is open source and available under the MIT License.
-
-## 📬 Contact
-
-- **Email**: nashidk1999@gmail.com
-- **LinkedIn**: [nashid-mern](https://www.linkedin.com/in/nashid-mern)
-- **GitHub**: [Nashid-k](https://github.com/Nashid-k)
+<p align="center">
+  <strong>My personal portfolio website built with React, Vite, Tailwind CSS, and Framer Motion. Features a premium glassmorphic UI, dynamic project links, and an interactive chat widget.</strong>
+</p>
 
 ---
 
-Built with ❤️ by Nashid K
+## 📌 Project Overview
+This website serves as my primary professional portfolio. It displays my skills, experience, and projects dynamically by linking directly to my production repositories.
+
+### ✨ Key Features
+*   **Apple-Inspired Glassmorphism:** Clean, modern aesthetics with smooth dark/light mode configurations.
+*   **Framer Motion Animations:** Fluid scroll reveals, spring transitions, and interactive card hover overlays.
+*   **Dynamic Repository Integrations:** Projects link directly to active codebase repositories (e.g. Axiom, PrepHub, Aura).
+*   **Fully Responsive:** Fluid layouts designed to work seamlessly across mobile, tablet, and desktop viewports.
+
+---
+
+## 📂 Project Structure
+
+```text
+src/
+├── assets/       # Static logo and icon vectors
+├── components/   # UI Layout panels (Navbar, Hero, Experience, Skills, Projects, Contact)
+│   └── ui/       # Custom reusable primitive components (Spotlight cards, buttons)
+├── data.js       # Centralized skills, experience, and project data definitions
+├── index.css     # Global style directives and Tailwind classes
+└── main.jsx      # Vite React boot file
+```
+
+---
+
+## ⚙️ Local Development Setup
+
+1. **Clone the Repository:**
+   ```bash
+   git clone https://github.com/Nashid-k/modern-react-portfolio.git
+   cd modern-react-portfolio
+   ```
+
+2. **Install Dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Start Development Server:**
+   ```bash
+   npm run dev
+   ```
+
+---
+
+## 🛡️ Best Practices & Quality Standards
+*   **Component-Driven Development:** Reusable components separated from data models.
+*   **Asset Optimization:** Icons imported dynamically to reduce build bundle payloads.
+*   **Standard Git Flow:** Structured commit logs.
