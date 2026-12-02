@@ -90,16 +90,19 @@ const Projects = memo(() => {
                                         <h3 className="text-2xl font-bold text-neutral-900 dark:text-white group-hover:text-apple-blue transition-colors">
                                             {project.title}
                                         </h3>
-                                        <motion.a
-                                            href={project.live || "#"}
-                                            target="_blank"
-                                            rel="noopener noreferrer"
-                                            className="p-2 rounded-full bg-black/5 dark:bg-white/5 hover:bg-black/10 dark:hover:bg-white/10 text-neutral-900 dark:text-white transition-all duration-300"
-                                            whileHover={{ scale: 1.1, rotate: 45 }}
-                                            whileTap={{ scale: 0.95 }}
-                                        >
-                                            <ArrowUpRight size={18} />
-                                        </motion.a>
+                                        {project.live && (
+                                            <motion.a
+                                                href={project.live}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                aria-label={`Open live demo for ${project.title}`}
+                                                className="p-2 rounded-full bg-black/5 dark:bg-white/5 hover:bg-black/10 dark:hover:bg-white/10 text-neutral-900 dark:text-white transition-all duration-300"
+                                                whileHover={{ scale: 1.1, rotate: 45 }}
+                                                whileTap={{ scale: 0.95 }}
+                                            >
+                                                <ArrowUpRight size={18} />
+                                            </motion.a>
+                                        )}
                                     </div>
 
                                     <div className="flex flex-wrap gap-2">
